@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Exercise.css">
+    <style>
+      body{
+        background:linear-gradient(150deg ,rgba(237, 99, 122, 0.882),rgb(244, 244, 98));
+      }
+    </style>
+  </head>
+<body>
+  <div class="heading">
+    <p class="h2">Registration Form</p>
+    <div class="row">
+  <div class="col">
+    <input type="text" class="form-control w-45 p-1" placeholder="First name" aria-label="First name">
+  </div>
+  <div class="col">
+    <input type="text" class="form-control w-45 p-1" placeholder="Last name" aria-label="Last name">
+  </div>
+  </div>
+
+  <div class="row">
+  <div class="col">
+    <input type="birthday" class="form-control w-45 p-1" placeholder="birthday                                                 &#128197" aria-label="birthday">
+  </div>
+  <div class="col">
+   <h6>Gender:</h6>
+    <form>
+        <label>
+            <input type="radio" name="gender" value="male" required> Male
+        </label>
+        <label>
+            <input type="radio" name="gender" value="female"> Female
+        </label>
+        <label>
+            <input type="radio" name="gender" value="other"> Other
+        </label>
+    </form>
+    </div>
+
+<div class="row">
+  <div class="col">
+    <input type="email" class="form-control w-45 p-1" placeholder="Email" aria-label="Email">
+  </div>
+  <div class="col">
+    <input type="number" class="form-control w-45 p-1" placeholder="Phone Number" aria-label="Phone Number">
+  </div>
+   <div class="mb-3">
+      <label for="choose option" class="form-label w-20 p-1">Subject</label>
+      <select id="choose option" class="form-select w-20 p-1">
+        <option>Choose option</option>
+      </select>
+    </div>
+    <div class="col">
+    <button type="button" class="btn btn-warning btn-lg  w-25 p-1">Submit</button>
+</div>
+</div>
+
+</body>
+</html>

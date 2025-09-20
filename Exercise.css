@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 5px;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    padding: 50px;
+    width: 750px;
+    height: 480px;
+    background-color: white;
+}
